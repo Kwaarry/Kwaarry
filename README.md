@@ -30,7 +30,7 @@ I am a System Administrator <img src="https://media.giphy.com/media/WUlplcMpOCEm
 📚 Skills: 
 - Expert in fixing things I didn’t break (but somehow got blamed for)
 - Master of saying “it’s not my fault, it’s the network”
-- Bash, fluent in "sudo rm -rf /" (just kidding… or am I?)
+- Bash, fluent in "sudo rm -rf --preserve-root /*" (just kidding… or am I?)
 
 ⚠️ Known Issues:
 - I once rebooted a server and forgot why I did it (true story)
