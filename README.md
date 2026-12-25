@@ -27,13 +27,10 @@ I am a System Administrator <img src="https://media.giphy.com/media/WUlplcMpOCEm
 - Automate everything (except my bad decisions)
 - Write scripts that no one else understands (including future-me)
   
-📚 Skills:
-- 🐧 Linux system administration, Bash scripting, and SSH
-- 🌐 Network troubleshooting with TP-Link Omada, VLANs, DHCP, and DNS
-- 🔒 VPN setup and routing with Xray
-- 🖥️ Virtualization with Proxmox and container management with Docker Compose
-- ✉️ Mail server administration with Postal and Stalwart, including SMTP, IMAP, SPF, DKIM, and DMARC
-- 🚀 Version control with Git and automated deployments with GitHub Actions
+📚 Skills: 
+- Expert in fixing things I didn’t break (but somehow got blamed for)
+- Master of saying “it’s not my fault, it’s the network”
+- Bash, fluent in "sudo rm -rf --preserve-root /*" (just kidding… or am I?)
 
 ⚠️ Known Issues:
 - I once rebooted a server and forgot why I did it (true story)
@@ -52,9 +49,26 @@ Currently keeping servers alive and trying not to break anything important.
 
 ### :hammer_and_wrench: Languages and Tools :
 <div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/gnubash/4EAA25" title="Bash"  alt="Bash" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/gnubash/4EAA25" title="Bash" alt="Bash" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ssh/ssh-original-wordmark.svg" title="SSH" alt="SSH" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/proxmox/E57000" title="Proxmox" alt="Proxmox" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" title="Nginx" alt="Nginx" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/tplink/4ACBD6" title="TP-Link Omada" alt="TP-Link Omada" width="40" height="40"/>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://xtls.github.io/logo-dark.svg"/>
+    <img src="https://xtls.github.io/logo-light.svg" title="Xray" alt="Xray" width="40" height="40"/>
+  </picture>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original-wordmark.svg" title="MariaDB" alt="MariaDB" width="40" height="40"/>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://docs.postalserver.io/logo-dark.svg"/>
+    <img src="https://docs.postalserver.io/logo-light.svg" title="Postal" alt="Postal" width="96" height="26"/>
+  </picture>&nbsp;
+  <img src="https://stalw.art/favicon.svg" title="Stalwart" alt="Stalwart" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" title="GitHub Actions" alt="GitHub Actions" width="40" height="40"/>
 </div>
 
 ---
