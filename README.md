@@ -9,7 +9,7 @@
      <img src="https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
   </a> -->
 </div>
-  <img src="https://komarev.com/ghpvc/?username=Kwaarry&style=flat-square&color=blue" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=kwaarry&style=flat-square&color=blue" alt="Profile views"/>
   <h1>
   hey there
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
@@ -27,10 +27,13 @@ I am a System Administrator <img src="https://media.giphy.com/media/WUlplcMpOCEm
 - Automate everything (except my bad decisions)
 - Write scripts that no one else understands (including future-me)
   
-📚 Skills: 
-- Expert in fixing things I didn’t break (but somehow got blamed for)
-- Master of saying “it’s not my fault, it’s the network”
-- Bash, fluent in "sudo rm -rf --preserve-root /*" (just kidding… or am I?)
+📚 Skills:
+- 🐧 Linux system administration, Bash scripting, and SSH
+- 🌐 Network troubleshooting with TP-Link Omada, VLANs, DHCP, and DNS
+- 🔒 VPN setup and routing with Xray
+- 🖥️ Virtualization with Proxmox and container management with Docker Compose
+- ✉️ Mail server administration with Postal and Stalwart, including SMTP, IMAP, SPF, DKIM, and DMARC
+- 🚀 Version control with Git and automated deployments with GitHub Actions
 
 ⚠️ Known Issues:
 - I once rebooted a server and forgot why I did it (true story)
@@ -59,11 +62,12 @@ Currently keeping servers alive and trying not to break anything important.
 ### :fire: My Stats :
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Kwaarry&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=kwaarry&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kwaarry&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=kwaarry&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kwaarry&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=false&order=2" height="150" alt="languages graph"  />
 </div>
 
 ---
