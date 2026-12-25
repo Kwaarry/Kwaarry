@@ -49,8 +49,8 @@ Currently keeping servers alive and trying not to break anything important.
 
 ### :hammer_and_wrench: Languages and Tools :
 <div>
-  <img src="./assets/tools/systems.svg" width="346" height="56" alt="Linux, Bash, SSH, Proxmox, Docker, Nginx, and TP-Link Omada"/>
-  <img src="./assets/tools/services.svg" width="346" height="56" alt="Xray, MySQL, MariaDB, Postal, Stalwart, Git, and GitHub Actions"/>
+  <img src="./assets/tools/systems.svg" width="234" height="30" alt="Linux, Bash, SSH, Proxmox, Docker, Nginx, and TP-Link Omada"/>
+  <img src="./assets/tools/services.svg" width="234" height="30" alt="Xray, MySQL, MariaDB, Postal, Stalwart, Git, and GitHub Actions"/>
 </div>
 
 ---
